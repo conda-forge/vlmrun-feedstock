@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.3"
+  version: "0.10.0"
 
 package:
   name: vlmrun
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/v/vlmrun/vlmrun-${{ version }}.tar.gz
-  sha256: 13a622fa2481b7a75d3f376987a9cecee874cdde1de181a6895b504a7094d16d
+  sha256: cc20cc3d407ee6bed78ac88cb0ab89c4f63e34356eec74963de0e5c0d80085e2
 
 build:
   number: 0
